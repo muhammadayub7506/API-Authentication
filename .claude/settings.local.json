@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(composer *)",
+      "PowerShell(Get-ChildItem \"F:\\\\xampp\\\\htdocs\\\\AuthAPI_temp\" -Force | ForEach-Object { Move-Item $_.FullName \"F:\\\\xampp\\\\htdocs\\\\AuthAPI\\\\\" -Force }; Write-Host \"Moved all files\")",
+      "PowerShell(& \"C:\\\\xampp\\\\mysql\\\\bin\\\\mysql.exe\" -u root -e \"CREATE DATABASE IF NOT EXISTS auth_api CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\" 2>&1; Write-Host \"DB created\")"
+    ]
+  }
+}
